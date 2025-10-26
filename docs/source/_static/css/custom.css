@@ -1,0 +1,38 @@
+/*******************************************************************************
+ *  add padding to the jupyter-sphinx widgets
+ */
+div.jupyter_container.docutils {
+  padding: 0.4em;
+}
+
+/*******************************************************************************
+ *  make the footer inlined
+ */
+.footer-item {
+  display: inline-block;
+}
+.footer-item:not(:last-child) {
+  border-right: 1px solid var(--pst-color-text-base);
+  margin-right: 0.5em;
+  padding-right: 0.5em;
+}
+
+/*******************************************************************************
+ * overwrite image filter in dark theme 
+ * most of our images are from SEPAL which is already using a dark theme 
+ * there is no need for extra contrast and dimned brightness
+ */
+html[data-theme="dark"] img {
+  filter: brightness(1) contrast(1);
+}
+
+/*******************************************************************************
+ * Customize the colors of the website
+ */
+html[data-theme="light"] {
+  --pst-color-primary: #196692;
+}
+
+html[data-theme="dark"] {
+  --pst-color-primary: #196692;
+}
